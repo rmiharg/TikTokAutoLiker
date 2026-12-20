@@ -9,13 +9,13 @@
 /* Begin PBXBuildFile section */
 		A1000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000001; };
 		A1000002 /* AutoLikerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000002; };
-		A1000003 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A2000003; };
+
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		A2000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		A2000002 /* AutoLikerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutoLikerViewController.swift; sourceTree = "<group>"; };
-		A2000003 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+
 		A2000004 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A2000010 /* TikTokAutoLiker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TikTokAutoLiker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -44,7 +44,7 @@
 			children = (
 				A2000001 /* AppDelegate.swift */,
 				A2000002 /* AutoLikerViewController.swift */,
-				A2000003 /* LaunchScreen.storyboard */,
+
 				A2000004 /* Info.plist */,
 			);
 			path = TikTokAutoLiker;
@@ -111,7 +111,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1000003 /* LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
